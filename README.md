@@ -17,8 +17,8 @@
 Hi, I'm **Aril**, 
 <!-- a **Frontend Developer** passionate about building modern, scalable, and user-friendly web applications using **React and TypeScript**. -->
 
-Third-year **Information Technology student** at **State Polytechnic of Malang (Polinema)**  
-and **Digital Transformation Intern** at **PT PAL Indonesia (PERSERO)**  
+Fourth-year **Information Technology student** at **State Polytechnic of Malang (Polinema)**  
+and **Digital Transformation Intern** at **PT PAL Indonesia (Persero)**  
 <!-- Interested in **modern UI architecture, performance optimization, and scalable frontend systems** -->
 
 **Portfolio:**  
